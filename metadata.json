@@ -1,0 +1,6 @@
+{
+  "name": "Spacecraft Website Hero",
+  "description": "A highly polished, responsive hero section for a spacecraft engineering website based on the reference layout, featuring modern typography, glassmorphism cards, interactive metrics, and a pure black background.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
